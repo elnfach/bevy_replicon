@@ -156,4 +156,7 @@ std_instead_of_alloc = "warn"
 std_instead_of_core = "warn"
 
 [patch.crates-io]
-bevy = { git = "https://github.com/bevyengine/bevy" }
+bevy = {
+  git = "https://github.com/bevyengine/bevy",
+  rev = "489818930b7ec268455fe371b3c5b0fb1c0c46c3",
+}
